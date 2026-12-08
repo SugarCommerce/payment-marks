@@ -52,7 +52,8 @@ Icons::register( 'payment', [
 
 ## The marks
 
-The shapes are [Simple Icons](https://simpleicons.org/)' (CC0). The marks
+The shapes are [Simple Icons](https://simpleicons.org/)' (CC0), but Link's,
+which is drawn here. The marks
 are trademarks of their owners and are shown only to say how somebody paid.
 
 ## Requirements

@@ -21,7 +21,8 @@ namespace SugarCommerce\PaymentMarks;
  * `mastercard`, `amex`, `apple_pay`, `google_pay`, `link`; and `paypal`.
  * Which mark an order shows is the shop's decision, made from what its
  * gateway said; this only has the pictures. The shapes are Simple Icons'
- * (CC0); the marks themselves are their owners' trademarks.
+ * (CC0), but Link's, which is drawn here; the marks themselves are their
+ * owners' trademarks.
  *
  * Nothing here prints: a caller hands the files to its own icon renderer
  * (a field kit icon set, say), which cleans and draws them.
